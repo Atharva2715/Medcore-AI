@@ -1,9 +1,0 @@
-fastapi
-uvicorn
-sqlalchemy
-pandas
-transformers
-torch
-scikit-learn
-pydantic
-python-multipart
